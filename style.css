@@ -114,8 +114,11 @@ button#start-btn:hover {
 }
 
 .key.wide {
-    max-width: 58px;
-    font-size: 11px;
+    max-width: 150px;
+    height: 44px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    background-color: #636566;
 }
 
 /* Extra kompakt anpassning för mobilskärmar */
