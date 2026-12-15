@@ -140,8 +140,9 @@ button#start-btn:hover {
     }
 
     .key.wide {
-        max-width: 50px;
-        font-size: 10px;
+        max-width: 130px;
+        height: 40px;
+        font-size: 13px;
     }
 }
 
