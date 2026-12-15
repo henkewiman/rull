@@ -15,9 +15,10 @@ const message = document.getElementById("message");
 const keyboard = document.getElementById("keyboard");
 
 const keyboardLayout = [
+    ["ENTER", "BACKSPACE"],
     ["Q", "W", "E", "R", "T", "Y", "U", "I", "O", "P", "Å"],
     ["A", "S", "D", "F", "G", "H", "J", "K", "L", "Ö", "Ä"],
-    ["ENTER", "Z", "X", "C", "V", "B", "N", "M", "BACKSPACE"]
+    ["Z", "X", "C", "V", "B", "N", "M"]
 ];
 
 startBtn.disabled = true;
